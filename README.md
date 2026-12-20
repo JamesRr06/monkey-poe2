@@ -13,7 +13,21 @@ pobb.in, pob.codes, poe.ninja or poe2db.tw, and see:
 
 Links are kept in the address bar (`?build=<link>`), so a page can be shared as is.
 
-Planned next: crafting guide, item pricing.
+Second module: **crafting guide**, adapted to the imported character (or to numbers typed by
+hand, for players without Path of Building):
+
+- reads resistances (with PoB's over-cap margin), attribute requirements, life vs energy shield,
+  defence type and attack/spell/minion from the build, all editable
+- ranks gear slots from weakest to best for this character
+- for the chosen slot: best base (and the best one wearable at the current level), prefixes and
+  suffixes to aim for with T1-T3 and item levels, the lowest tier that is enough, what the
+  replaced item's resistances/attributes mean for the new one, and what does not fit (leftovers)
+- step-by-step method with PoE2 currency (essences, Exalted/Chaos/Annulment and their omens,
+  Fracturing), and trade filters to buy it instead
+
+It gives rules, not odds: mod weights are not in the game files.
+
+Planned next: item pricing.
 
 ## Stack
 
@@ -38,6 +52,12 @@ npm run build
 ([grindinggear/poe2-skilltree-export](https://github.com/grindinggear/poe2-skilltree-export)).
 When GGG publishes a new tree, update `PINNED_REF` / `PINNED_LABEL` in `scripts/build-tree.mjs`
 and run `npm run tree:update`.
+
+### Crafting data
+
+`public/data/craft.json` is built from Path of Building PoE2's data files (mods with tiers and
+item levels, base types, essences). When PoB updates its data for a new patch, update
+`PINNED_COMMIT` / `PINNED_LABEL` in `scripts/build-craft-data.mjs` and run `npm run craft:update`.
 
 ## Deploy (Cloudflare Pages)
 
