@@ -1,0 +1,33 @@
+Item Class: Two Hand Swords
+Rarity: Rare
+Torment Bane
+Tyrant Blade
+--------
+Quality: +20% (augmented)
+Physical Damage: 334-654 (augmented)
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.20
+--------
+Requires: Level 78, 102 Str, 73 Dex
+--------
+Sockets: S S 
+--------
+Item Level: 82
+--------
+36% increased Physical Damage (rune)
+--------
+{ Implicit Modifier }
+Intimidate enemies in your Presence on kill
+--------
+{ Prefix Modifier "Cruel" (Tier: 3) — Damage, Physical, Attack }
+148(135-154)% increased Physical Damage
+{ Desecrated Prefix Modifier "Steady" (Tier: 4) — Attack }
++235(168-236) to Accuracy Rating
+{ Crafted Prefix Modifier "Razor-sharp" (Tier: 3) — Damage, Physical, Attack }
+Adds 32(21-32) to 54(36-54) Physical Damage
+{ Suffix Modifier "of the Phantom" (Tier: 1) — Attribute }
++32(31-33) to Dexterity
+{ Suffix Modifier "of Devouring" (Tier: 2) — Mana }
+Gain 34(28-35) Mana per enemy killed
+{ Suffix Modifier "of the Locust" (Tier: 4) — Life, Physical, Attack }
+Leeches 6.19(6-6.9)% of Physical Damage as Life

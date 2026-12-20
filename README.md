@@ -27,7 +27,14 @@ hand, for players without Path of Building):
 
 It gives rules, not odds: mod weights are not in the game files.
 
-Planned next: item pricing.
+Third module: **price check** (`#price`).
+
+- PC: copy an item in game (Ctrl+C or Ctrl+Alt+C) and paste it; pasting the same item several
+  times is fine (duplicates are ignored). Mods show their origin (desecrated, crafted, rune…) and tier.
+- PS5: describe the item in a guided form (rarity, base type, mods picked from suggestions).
+- Search by name for currency, gems, runes and uniques.
+- Currency, stackables and uniques get a reference price from poe.ninja. Rares get a prefilled
+  search on the official trade site, with the item's best mods at 90 % of their value.
 
 ## Stack
 
@@ -35,13 +42,21 @@ Planned next: item pricing.
 - Cloudflare Pages (free plan) for hosting, with one Pages Function, `functions/api/build.ts`,
   that downloads the raw code behind a share link (those sites don't allow cross-origin
   requests from browsers). It only reaches the hosts listed in `src/lib/pob/links.ts`.
+- Two more Pages Functions, cached at Cloudflare's edge:
+  - `functions/api/prices.ts`: reference prices from poe.ninja (cached 30 min; poe.ninja asks
+    that requests come from a backend, not from each visitor).
+  - `functions/api/stats.ts`: the trade site's list of stats (cached a day), used to match mods
+    to trade filters. If pathofexile.com refuses it, the site falls back to
+    `public/data/trade-stats.json`, saved with `npm run stats:update` from your own computer.
+- The site never calls the trade search API itself: it opens pathofexile.com/trade2 with the
+  search prefilled, so no shared rate limit can be exhausted.
 - Vitest for tests
 
 ## Develop
 
 ```sh
 npm install
-npm run dev        # http://localhost:5173, /api/build works in dev too
+npm run dev        # http://localhost:5173, the /api routes work in dev too
 npm test
 npm run build
 ```

@@ -12,6 +12,7 @@
     "test": "vitest run",
     "typecheck": "tsc -b",
     "tree:update": "node scripts/build-tree.mjs",
+    "stats:update": "node scripts/update-trade-stats.mjs",
     "craft:update": "node scripts/build-craft-data.mjs"
   },
   "dependencies": {

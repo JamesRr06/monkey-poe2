@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
 import { BuildView } from "./components/BuildView";
+import { PriceCheck } from "./components/PriceCheck";
 import { CraftGuide } from "./components/CraftGuide";
 import { SUPPORTED_SITE_LABELS, looksLikeUrl } from "./lib/pob/links";
 import { loadBuild } from "./lib/pob/load";
@@ -10,6 +11,13 @@ export function App() {
   const [build, setBuild] = useState<Build | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
+  const [page, setPage] = useState<"build" | "price">(() => (window.location.hash === "#price" ? "price" : "build"));
+
+  useEffect(() => {
+    const onHash = () => setPage(window.location.hash === "#price" ? "price" : "build");
+    window.addEventListener("hashchange", onHash);
+    return () => window.removeEventListener("hashchange", onHash);
+  }, []);
 
   const open = useCallback(async (value: string) => {
     setLoading(true);
@@ -45,7 +53,15 @@ export function App() {
         <p>Free helper tools for Path of Exile 2 players</p>
       </header>
 
+      <nav className="site-nav">
+        <a href="#build" aria-current={page === "build" ? "page" : undefined}>Build &amp; crafting</a>
+        <a href="#price" aria-current={page === "price" ? "page" : undefined}>Price check</a>
+      </nav>
+
       <main>
+        {page === "price" && <PriceCheck />}
+        {page === "build" && (
+        <>
         <section className="card import">
           <h2>View a build</h2>
           <form
@@ -85,6 +101,8 @@ export function App() {
         {build && <BuildView build={build} />}
 
         <CraftGuide build={build} />
+        </>
+        )}
       </main>
 
       <footer className="site-footer">
@@ -95,6 +113,7 @@ export function App() {
         <p>
           Passive tree data from Grinding Gear Games' official{" "}
           <a href="https://github.com/grindinggear/poe2-skilltree-export" target="_blank" rel="noreferrer">tree export</a>.
+          Item prices from <a href="https://poe.ninja/poe2/economy" target="_blank" rel="noreferrer">poe.ninja</a>.
           Crafting tiers and bases from Path of Building PoE2's data files. Build codes from{" "}
           <a href="https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2" target="_blank" rel="noreferrer">Path of Building PoE2</a>.
         </p>
