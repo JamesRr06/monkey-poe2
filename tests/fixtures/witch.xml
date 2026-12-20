@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathOfBuilding2>
+	<Build level="92" targetVersion="0_1" className="Witch" ascendClassName="Blood Mage" mainSocketGroup="1" viewMode="TREE" characterLevelAutoMode="false">
+		<PlayerStat stat="Life" value="4210"/>
+		<PlayerStat stat="EnergyShield" value="0"/>
+		<PlayerStat stat="Mana" value="1100"/>
+		<PlayerStat stat="Spirit" value="160"/>
+		<PlayerStat stat="CombinedDPS" value="1834567.25"/>
+		<PlayerStat stat="TotalDPS" value="1500000"/>
+		<PlayerStat stat="FireResist" value="75"/>
+		<PlayerStat stat="ColdResist" value="75"/>
+		<PlayerStat stat="LightningResist" value="76"/>
+		<PlayerStat stat="ChaosResist" value="-12"/>
+		<PlayerStat stat="Str" value="80"/>
+		<PlayerStat stat="Dex" value="60"/>
+		<PlayerStat stat="Int" value="250"/>
+		<PlayerStat stat="EffectiveMovementSpeedMod" value="1.25"/>
+		<FullDPSSkill stat="Essence Drain" value="900000" skillPart="" source=""/>
+	</Build>
+	<Tree activeSpec="1">
+		<Spec title="Endgame" treeVersion="0_4" classId="3" ascendClassId="2" classInternalId="3" ascendancyInternalId="Witch2" secondaryAscendClassId="0" nodes="54447,4739,44871,18845,22419,30346,56216,1755,55807,18407,29695,34006,9485,41965,6686,47555,43736,15408,60685,51184,39886,53697,2254,1826,42736,3242,22314,29502,56935,3041,4748,13769,14666,47307,39037,4203,59636,22821,45522,51968,3165,8415,23416,26282,26383,27667,30071,30117,999999" masteryEffects="">
+			<URL>https://www.pathofexile.com/passive-skill-tree/</URL>
+			<WeaponSet1 nodes="4739,44871"/>
+			<WeaponSet2 nodes="18845"/>
+			<Sockets/>
+		</Spec>
+		<Spec title="Leveling" treeVersion="0_4" classInternalId="3" ascendancyInternalId="" nodes="54447,4739" masteryEffects=""/>
+	</Tree>
+	<Skills activeSkillSet="1" defaultGemLevel="normalMaximum" defaultGemQuality="0">
+		<SkillSet id="1" title="Main">
+			<Skill enabled="true" label="" slot="" mainActiveSkill="1" includeInFullDPS="true">
+				<Gem nameSpec="Essence Drain" skillId="EssenceDrainPlayer" gemId="Metadata/Items/Gems/SkillGemEssenceDrain" level="20" quality="20" enabled="true"/>
+				<Gem nameSpec="Deliberation" skillId="SupportDeliberationPlayer" gemId="Metadata/Items/Gems/SupportGemDeliberation" level="1" quality="0" enabled="true"/>
+				<Gem nameSpec="Controlled Destruction" skillId="SupportControlledDestructionPlayer" gemId="Metadata/Items/Gems/SupportGemControlledDestruction" level="1" quality="0" enabled="false"/>
+			</Skill>
+			<Skill enabled="true" label="Auras" slot="" mainActiveSkill="1">
+				<Gem nameSpec="Archmage" skillId="ArchmagePlayer" gemId="Metadata/Items/Gems/SkillGemArchmage" level="18" quality="0" enabled="true"/>
+			</Skill>
+			<Skill enabled="true" removed="true" mainActiveSkill="1">
+				<Gem nameSpec="Old Skill" level="1" quality="0" enabled="true"/>
+			</Skill>
+		</SkillSet>
+	</Skills>
+	<Items activeItemSet="1">
+		<Item id="1">
+Rarity: RARE
+Doom Grip
+Expert Plated Gauntlets
+Unique ID: abc123
+Item Level: 82
+Quality: 20
+LevelReq: 65
+Implicits: 0
+{tags:life}{range:0.5}+90 to maximum Life
+{crafted}+40% to Fire Resistance
+24% increased Armour
+<ModRange id="1" range="0.5"/>
+		</Item>
+		<Item id="2">
+Rarity: UNIQUE
+Atziri's Disdain
+Gold Circlet
+Item Level: 80
+Implicits: 1
++12% to all Elemental Resistances
++100 to maximum Energy Shield
+		</Item>
+		<Item id="3">
+Rarity: MAGIC
+Vaal Sabatons of the Fox
+Implicits: 0
++20 to Dexterity
+		</Item>
+		<ItemSet id="1" title="Default">
+			<Slot name="Gloves" itemId="1"/>
+			<Slot name="Helmet" itemId="2"/>
+			<Slot name="Boots" itemId="3"/>
+			<Slot name="Ring 1" itemId="0"/>
+		</ItemSet>
+	</Items>
+	<Notes>^xE05030Level with Firebolt^7 then swap.</Notes>
+</PathOfBuilding2>
