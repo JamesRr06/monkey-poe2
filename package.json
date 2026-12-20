@@ -11,7 +11,8 @@
     "preview": "vite preview",
     "test": "vitest run",
     "typecheck": "tsc -b",
-    "tree:update": "node scripts/build-tree.mjs"
+    "tree:update": "node scripts/build-tree.mjs",
+    "craft:update": "node scripts/build-craft-data.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",
