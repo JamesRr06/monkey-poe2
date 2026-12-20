@@ -10,5 +10,5 @@
     "noEmit": true,
     "skipLibCheck": true
   },
-  "include": ["./**/*.ts", "../src/server/buildProxy.ts", "../src/lib/pob/links.ts"]
+  "include": ["./**/*.ts", "../src/server/buildProxy.ts", "../src/lib/pob/links.ts", "../src/server/pricesProxy.ts", "../src/server/statsProxy.ts"]
 }
