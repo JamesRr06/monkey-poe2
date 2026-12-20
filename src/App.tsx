@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
 import { BuildView } from "./components/BuildView";
+import { CraftGuide } from "./components/CraftGuide";
 import { SUPPORTED_SITE_LABELS, looksLikeUrl } from "./lib/pob/links";
 import { loadBuild } from "./lib/pob/load";
 import type { Build } from "./lib/pob/parse";
@@ -82,6 +83,8 @@ export function App() {
         </section>
 
         {build && <BuildView build={build} />}
+
+        <CraftGuide build={build} />
       </main>
 
       <footer className="site-footer">
@@ -92,7 +95,7 @@ export function App() {
         <p>
           Passive tree data from Grinding Gear Games' official{" "}
           <a href="https://github.com/grindinggear/poe2-skilltree-export" target="_blank" rel="noreferrer">tree export</a>.
-          Build codes from{" "}
+          Crafting tiers and bases from Path of Building PoE2's data files. Build codes from{" "}
           <a href="https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2" target="_blank" rel="noreferrer">Path of Building PoE2</a>.
         </p>
       </footer>
